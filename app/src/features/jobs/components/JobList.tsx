@@ -15,7 +15,7 @@ export const JobList: FC = () => {
       {filteredJobs.length === 0 ? (
         <JobsEmptyState />
       ) : (
-        <div className="flex flex-col divide-y divide-[#e2e5e9] border border-[#e2e5e9] rounded-lg bg-white overflow-hidden">
+        <div className="flex flex-col divide-y divide-[#e2e5e9] border border-[#e2e5e9] rounded-lg bg-white overflow-hidden py-2 sm:py-4">
           {filteredJobs.map((job) => (
             <JobCard key={job.id} job={job} />
           ))}

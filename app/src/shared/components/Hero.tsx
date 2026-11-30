@@ -4,7 +4,7 @@ import { Link } from "react-router";
 
 export const Hero: FC = () => {
   return (
-    <section className="pt-14 pb-12 sm:pt-20 sm:pb-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#e2e5e9]">
+    <section className="pt-10 pb-8 sm:pt-14 sm:pb-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#e2e5e9]">
       <div className="max-w-3xl">
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#0e1013] tracking-tight leading-[1.08] mb-6">
           As melhores vagas em startups de tecnologia

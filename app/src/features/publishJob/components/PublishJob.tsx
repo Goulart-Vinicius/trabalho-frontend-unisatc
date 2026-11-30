@@ -37,7 +37,7 @@ export const PublishJob: FC = () => {
   }
 
   return (
-    <section className="py-16 sm:py-20 bg-white border-t border-[#e2e5e9]">
+    <section className="py-10 sm:py-16 bg-white border-t border-[#e2e5e9]">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <Link
           to="/"

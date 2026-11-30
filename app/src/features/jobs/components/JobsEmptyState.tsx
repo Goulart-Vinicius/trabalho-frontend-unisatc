@@ -6,7 +6,7 @@ export const JobsEmptyState: FC = () => {
   const { clearFilters } = useJobsContext();
 
   return (
-    <div className="bg-white border border-[#e2e5e9] rounded-lg p-12 text-center">
+    <div className="bg-white border border-[#e2e5e9] rounded-lg p-10 sm:p-12 text-center">
       <div
         aria-hidden="true"
         className="w-10 h-10 rounded-full bg-[#f1f3f5] text-[#5f6774] flex items-center justify-center mx-auto mb-3 text-lg font-mono"

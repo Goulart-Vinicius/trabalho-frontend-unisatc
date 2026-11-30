@@ -20,7 +20,7 @@ export const JobsContent: FC = () => {
     : `${filteredJobs.length} ${filteredJobs.length === 1 ? "vaga" : "vagas"} filtradas`;
 
   return (
-    <section aria-labelledby="jobs-title" className="w-full">
+    <section aria-labelledby="jobs-title" className="w-full py-4 sm:py-8">
       <JobsHeader
         counterLabel={counterLabel}
         showClearFilters={!error && hasActiveFilters}

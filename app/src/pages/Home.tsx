@@ -10,7 +10,7 @@ export const Home: FC = () => {
       <Hero />
       <main
         id="vagas"
-        className="py-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full"
+        className="py-8 sm:py-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full"
       >
         <Jobs />
       </main>

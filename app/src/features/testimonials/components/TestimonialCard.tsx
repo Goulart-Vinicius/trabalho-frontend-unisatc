@@ -7,7 +7,7 @@ interface ITestimonialCardProps {
 
 export const TestimonialCard: FC<ITestimonialCardProps> = ({ testimonial }) => {
   return (
-    <div className="flex flex-col justify-between p-6 bg-white border border-[#e2e5e9] rounded-lg shadow-xs hover:border-[#ccd2d9] transition-colors">
+    <div className="flex flex-col justify-between p-4 sm:p-6 bg-white border border-[#e2e5e9] rounded-lg shadow-xs hover:border-[#ccd2d9] transition-colors">
       <p className="text-sm text-[#0e1013] leading-relaxed mb-6 font-normal">
         "{testimonial.quote}"
       </p>

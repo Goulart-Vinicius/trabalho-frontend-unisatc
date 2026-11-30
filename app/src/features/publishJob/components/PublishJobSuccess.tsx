@@ -10,7 +10,7 @@ interface PublishJobSuccessProps {
 
 export const PublishJobSuccess: FC<PublishJobSuccessProps> = ({ data }) => {
   return (
-    <div className="space-y-6 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 my-8">
+    <div className="space-y-6 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 my-6 sm:my-8">
       <div className="text-center py-4 bg-[#f1f3f5] border border-[#e2e5e9] rounded-lg">
         <span className="font-semibold text-[#0047ff] text-lg">
           ✓ Vaga publicada com sucesso
