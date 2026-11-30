@@ -2,8 +2,8 @@
 
 ## Integrantes
 
-- [Nome completo 1] — GitHub: [Vinícius de Araujo Goulart]
-- [Nome completo 2] — GitHub: [Isabelle Machado De Matos]
+- [Vinícius de Araujo Goulart] — GitHub: [(https://github.com/Goulart-Vinicius)]
+- [Isabelle Machado De Matos] — GitHub: [(https://github.com/isabellemachado-source)]
 
 ## Como rodar
 
