@@ -25,7 +25,7 @@ export const JobsError: FC<IJobsErrorProps> = ({ error, onRetry }) => {
             >
               Não foi possível carregar as vagas
             </h2>
-            <p className="text-sm text-[#5f6774] break-words">{error}</p>
+            <p className="text-sm text-[#5f6774] wrap-break-word">{error}</p>
           </div>
           <Button
             onClick={onRetry}
