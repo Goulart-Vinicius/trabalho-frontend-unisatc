@@ -16,7 +16,7 @@ export const Hero: FC = () => {
         </p>
 
         <div className="flex flex-wrap items-center gap-3">
-          <Link to="/publish">
+          <Link to="/publicar">
             <Button id="btn-hero" size="md" variant="primary">
               Publicar vaga por R$ 299
             </Button>

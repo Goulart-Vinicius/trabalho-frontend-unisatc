@@ -40,7 +40,7 @@ export const Header: FC = () => {
           >
             Entrar
           </Link>
-          <Link to="/publish">
+          <Link to="/publicar">
             <Button size="sm" variant="cobalt" className="font-medium">
               Publicar vaga R$ 299
             </Button>

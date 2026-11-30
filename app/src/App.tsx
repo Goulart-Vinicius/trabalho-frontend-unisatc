@@ -62,7 +62,7 @@ export const App: FC = () => {
           }
         />
         <Route
-          path="/publish"
+          path="/publicar"
           element={
             <Suspense
               fallback={

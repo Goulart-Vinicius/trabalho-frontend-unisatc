@@ -19,7 +19,7 @@ export const Footer: FC = () => {
             Entrar
           </Link>
           <Link
-            to="/publish"
+            to="/publicar"
             className="hover:text-[#0e1013] transition-colors"
           >
             Publicar vaga
