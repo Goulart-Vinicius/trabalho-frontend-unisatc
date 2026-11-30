@@ -111,8 +111,7 @@ export const JobDetail: FC = () => {
           to="/"
           className="inline-flex items-center gap-2 text-sm font-medium text-[#0047ff] hover:underline"
         >
-          <span aria-hidden="true">←</span>
-          Voltar para as vagas
+          <span aria-hidden="true">←</span> Voltar para as vagas
         </Link>
 
         {/* Navigation between jobs */}
@@ -125,8 +124,7 @@ export const JobDetail: FC = () => {
             aria-label="Vaga anterior"
             className="font-medium"
           >
-            <span aria-hidden="true">←</span>
-            Anterior
+            <span aria-hidden="true">←</span> Anterior
           </Button>
           <span className="text-xs text-[#5f6774] font-mono px-2">
             {currentIndex + 1} / {allJobs.length}
@@ -139,8 +137,7 @@ export const JobDetail: FC = () => {
             aria-label="Próxima vaga"
             className="font-medium"
           >
-            Próxima
-            <span aria-hidden="true">→</span>
+            Próxima <span aria-hidden="true">→</span>
           </Button>
         </div>
       </div>
@@ -183,8 +180,7 @@ export const JobDetail: FC = () => {
             {job.salary}
           </div>
           <Button variant="cobalt" size="lg" onClick={handleApply}>
-            Candidatar-se a esta vaga
-            <span aria-hidden="true">→</span>
+            Candidatar-se a esta vaga <span aria-hidden="true">→</span>
           </Button>
         </div>
       </div>
@@ -208,8 +204,7 @@ export const JobDetail: FC = () => {
               Interessado nesta oportunidade?
             </p>
             <Button variant="cobalt" size="lg" onClick={handleApply}>
-              Candidatar-se agora
-              <span aria-hidden="true">→</span>
+              Candidatar-se agora <span aria-hidden="true">→</span>
             </Button>
           </div>
         </div>

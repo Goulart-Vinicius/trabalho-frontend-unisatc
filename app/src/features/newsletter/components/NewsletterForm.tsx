@@ -4,7 +4,7 @@ import { Button } from "../../../shared/ui/Button";
 import { type INewsletterForm } from "../hooks/useNewsletterForm";
 
 interface NewsletterFormProps {
-  onSubmit: React.FormEventHandler<HTMLFormElement>;
+  onSubmit: (event: React.SubmitEvent<HTMLFormElement>) => void;
   register: UseFormRegister<INewsletterForm>;
   errors: FieldErrors<INewsletterForm>;
 }
@@ -37,7 +37,7 @@ export const NewsletterForm: FC<NewsletterFormProps> = ({
           {...register("email", {
             required: "Por favor, digite seu endereço de e-mail.",
             pattern: {
-              value: /^\S+@\S+\.\S+$/,
+              value: /^[^@\s]+@[^.\s@]+(?:\.[^.\s@]+)+$/,
               message: "E-mail inválido",
             },
           })}
@@ -45,7 +45,12 @@ export const NewsletterForm: FC<NewsletterFormProps> = ({
             errors.email ? "border-red-500 bg-red-50/20" : "border-[#e2e5e9]"
           }`}
         />
-        <Button type="submit" variant="cobalt" size="md" className="w-full sm:w-auto">
+        <Button
+          type="submit"
+          variant="cobalt"
+          size="md"
+          className="w-full sm:w-auto"
+        >
           Assinar índice
         </Button>
       </div>

@@ -43,8 +43,7 @@ export const PublishJob: FC = () => {
           to="/"
           className="inline-flex items-center gap-2  py-4 text-sm font-medium text-[#0047ff] hover:underline"
         >
-          <span aria-hidden="true">←</span>
-          Voltar para as vagas
+          <span aria-hidden="true">←</span> Voltar para as vagas
         </Link>
 
         <header className="text-start mb-10">

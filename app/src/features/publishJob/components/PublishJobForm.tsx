@@ -25,7 +25,7 @@ const AREA_OPTIONS: { value: string; label: string }[] = [
 ];
 
 interface PublishJobFormProps {
-  onSubmit: (e: React.FormEvent<HTMLFormElement>) => void;
+  onSubmit: (e: React.SubmitEvent<HTMLFormElement>) => void;
   register: UseFormRegister<IPublishJobForm>;
   errors: FieldErrors<IPublishJobForm>;
   isSubmitting: boolean;
