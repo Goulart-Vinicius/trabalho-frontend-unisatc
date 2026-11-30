@@ -104,6 +104,7 @@ export const PublishJobForm: FC<PublishJobFormProps> = ({
           variant="cobalt"
           size="md"
           disabled={isSubmitting}
+          className="w-full sm:w-auto"
         >
           {isSubmitting ? "Publicando..." : "Publicar vaga por R$ 299"}
         </Button>
