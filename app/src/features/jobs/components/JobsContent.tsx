@@ -25,8 +25,10 @@ export const JobsContent: FC = () => {
         <div className="hidden sm:block">
           <JobFiltersSidebar />
         </div>
-        <div className="lg:col-span-3">
+        <div className="block sm:hidden">
           <JobFiltersMobile />
+        </div>
+        <div className="lg:col-span-3">
           <JobList />
         </div>
       </div>

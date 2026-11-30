@@ -30,7 +30,7 @@ export const JobFiltersMobile: FC = () => {
   }
 
   return (
-    <div className="sticky top-20 z-30 sm:hidden">
+    <div className="sticky top-20 z-30 ">
       <aside
         aria-label="Filtros de vagas"
         className="absolute left-0 top-0 w-full max-h-[calc(100vh-6rem)] overflow-y-auto bg-white border border-[#e2e5e9] rounded-lg p-5 shadow-xl flex flex-col gap-6"
