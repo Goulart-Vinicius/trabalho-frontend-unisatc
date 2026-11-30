@@ -146,7 +146,7 @@ export const JobDetail: FC = () => {
       </div>
 
       {/* Job Header */}
-      <div className="bg-white border border-[#e2e5e9] rounded-lg p-8 mb-6">
+      <div className="bg-white border border-[#e2e5e9] rounded-lg p-5 sm:p-8 mb-6">
         <div className="flex items-start gap-6 mb-6">
           <div
             aria-hidden="true"
@@ -190,7 +190,7 @@ export const JobDetail: FC = () => {
       </div>
 
       {/* Job Details */}
-      <div className="bg-white border border-[#e2e5e9] rounded-lg p-8 space-y-8">
+      <div className="bg-white border border-[#e2e5e9] rounded-lg p-5 sm:p-8 space-y-8">
         {/* Description */}
         <section>
           <h2 className="text-xl font-bold text-[#0e1013] mb-4">
