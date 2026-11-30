@@ -1,4 +1,4 @@
-import type { FC } from "react";
+import { useEffect, type FC } from "react";
 import { useJobsContext } from "../hooks/useJobsContext";
 import { JobFiltersSidebar } from "./JobFiltersSidebar";
 import { JobList } from "./JobList";
@@ -9,6 +9,11 @@ import { JobsHeader } from "./JobsHeader";
 export const JobsContent: FC = () => {
   const { filteredJobs, loading, error, hasActiveFilters, clearFilters } =
     useJobsContext();
+
+  useEffect(() => {
+    const count = filteredJobs.length;
+    document.title = `${count} ${count === 1 ? "vaga" : "vagas"} | OpenBoard`;
+  }, [filteredJobs.length]);
 
   const counterLabel = loading
     ? "Carregando..."
