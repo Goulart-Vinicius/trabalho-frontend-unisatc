@@ -27,7 +27,7 @@ export const JobDetailCard: FC<IJobDetailCardProps> = ({
   return (
     <article
       aria-labelledby={`job-detail-${role}`}
-      className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12"
+      className="max-w-4xl mx-auto py-8 sm:py-12"
     >
       {/* Job Header */}
       <div className="bg-white border border-[#e2e5e9] rounded-lg p-5 sm:p-8 mb-6">
