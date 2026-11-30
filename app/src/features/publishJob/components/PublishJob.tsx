@@ -51,7 +51,7 @@ export const PublishJob: FC = () => {
           <h2 className="text-3xl sm:text-4xl font-bold text-[#0e1013] tracking-tight mb-3">
             Publicar nova vaga
           </h2>
-          <p className="text-lg text-[#5f6774] max-w-2xl mx-auto">
+          <p className="text-lg text-[#5f6774] max-w-2xl">
             Preencha os dados abaixo. A vaga ficará disponível no índice aberto
             por 30 dias. Custo único de <strong>R$ 299</strong>.
           </p>
