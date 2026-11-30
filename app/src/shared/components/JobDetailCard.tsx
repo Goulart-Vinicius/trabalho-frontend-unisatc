@@ -31,7 +31,7 @@ export const JobDetailCard: FC<IJobDetailCardProps> = ({
     >
       {/* Job Header */}
       <div className="bg-white border border-[#e2e5e9] rounded-lg p-5 sm:p-8 mb-6">
-        <div className="flex items-start gap-6 mb-6">
+        <div className="flex flex-col sm:flex-row items-start gap-6 mb-6">
           <div
             aria-hidden="true"
             className="w-16 h-16 rounded flex items-center justify-center shrink-0 bg-[#0e1013] text-white font-bold text-xl shadow-sm"
