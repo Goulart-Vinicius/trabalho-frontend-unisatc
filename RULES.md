@@ -60,14 +60,14 @@ O projeto adota o padrão **Feature Folders**: cada domínio de negócio é uma 
 
 #### Estrutura de referência de uma feature
 
-```
+```md
 features/jobs/
-├── components/   # Componentes React (apenas JSX + consumo de hooks/contexto)
-├── context/      # Context + Provider (compartilhamento de estado interno)
-├── hooks/        # Custom hooks (fetch, lógica, derivações)
-├── types/        # Interfaces e tipos TypeScript (prefixo I obrigatório)
-├── utils/        # Funções puras sem efeitos colaterais
-└── index.ts      # Única exportação pública da feature
+├── components/ # Componentes React (apenas JSX + consumo de hooks/contexto)
+├── context/ # Context + Provider (compartilhamento de estado interno)
+├── hooks/ # Custom hooks (fetch, lógica, derivações)
+├── types/ # Interfaces e tipos TypeScript (prefixo I obrigatório)
+├── utils/ # Funções puras sem efeitos colaterais
+└── index.ts # Única exportação pública da feature
 ```
 
 #### Adicionando uma nova feature
@@ -109,10 +109,10 @@ O projeto segue rigorosamente o catálogo oficial de performance da Vercel:
 3. **Performance de Renderização no Navegador (`rendering-`)**:
    - **`content-visibility: auto`**: Aplicar `[content-visibility:auto] [contain-intrinsic-size:96px]` em listas ou feeds para evitar cálculos desnecessários de layout e pintura fora da viewport.
    - **Operador Ternário Estrito**: Para renderizações condicionais, use ternário (`condition ? <Component /> : null`), evitando a armadilha do `0` renderizado na tela ao usar `&&`.
-   - **Proibição de Ternários Aninhados (`no-nested-ternary` / `typescript:S3358`)**: *Ternary operators should not be nested*. É estritamente proibido aninhar operadores ternários (`cond1 ? a : cond2 ? b : c`). Extraia a lógica para uma instrução ou variável independente antes do retorno (*"Extract this nested ternary operation into an independent statement"*).
+   - **Proibição de Ternários Aninhados (`no-nested-ternary` / `typescript:S3358`)**: _Ternary operators should not be nested_. É estritamente proibido aninhar operadores ternários (`cond1 ? a : cond2 ? b : c`). Extraia a lógica para uma instrução ou variável independente antes do retorno (_"Extract this nested ternary operation into an independent statement"_).
 
 4. **Performance de JavaScript & Boas Práticas (`js-`)**:
-   - **Proibição de APIs Obsoletas (`typescript:S1874`)**: *Deprecated APIs should not be used*. Nunca utilize métodos, funções, propriedades ou tipos marcados como deprecated pelo TypeScript, React ou bibliotecas externas. Utilize as alternativas modernas recomendadas.
+   - **Proibição de APIs Obsoletas (`typescript:S1874`)**: _Deprecated APIs should not be used_. Nunca utilize métodos, funções, propriedades ou tipos marcados como deprecated pelo TypeScript, React ou bibliotecas externas. Utilize as alternativas modernas recomendadas.
    - **Lookups $O(1)$ com `Set` / `Map`**: Para comparações e filtros de múltiplos itens, converta arrays em `Set` antes de iterar, evitando buscas lineares $O(N)$ repetitivas.
    - **Saída Precoce (`js-early-exit`)**: Em filtros e predicados, retorne imediatamente `false` no primeiro critério não satisfeito.
    - **Hoisting Estático**: Constantes, estilos base, dicionários e contagens estáticas devem ser declarados fora do corpo dos componentes, no nível do módulo.
@@ -124,24 +124,24 @@ O projeto segue rigorosamente o catálogo oficial de performance da Vercel:
 A acessibilidade é requisito inegociável em todos os componentes:
 
 1. **HTML Semântico sobre ARIA (`typescript:S6819`)**:
-   - *Prefer tag over ARIA role*: Sempre prefira elementos HTML semânticos nativos (`<button>`, `<nav>`, `<aside>`, `<main>`, `<article>`, `<header>`, `<footer>`, `<dialog>`) em vez de aplicar atributos `role="..."` equivalentes em elementos genéricos como `<div>` ou `<span>`. Use `role` apenas quando o HTML5 nativo não oferecer um elemento equivalente (ex: `role="status"` ou `role="feed"`).
+   - _Prefer tag over ARIA role_: Sempre prefira elementos HTML semânticos nativos (`<button>`, `<nav>`, `<aside>`, `<main>`, `<article>`, `<header>`, `<footer>`, `<dialog>`) em vez de aplicar atributos `role="..."` equivalentes em elementos genéricos como `<div>` ou `<span>`. Use `role` apenas quando o HTML5 nativo não oferecer um elemento equivalente (ex: `role="status"` ou `role="feed"`).
 
 2. **Formulários**:
    - Todo `<input>` deve ter um `<label>` explicitamente conectado via `htmlFor` e `id`. Se visualmente oculto, use a classe `sr-only`.
    - Campos obrigatórios devem declarar `aria-required="true"`.
    - Mensagens de erro devem ser vinculadas ao campo via `aria-describedby` e possuir `role="alert"`. O input em estado de erro deve receber `aria-invalid="true"`.
 
-2. **Navegação & Semântica**:
+3. **Navegação & Semântica**:
    - Proibido usar `<div>` ou `<span>` com `onClick` para ações; utilize `<button>` nativo com `type="button"` ou `type="submit"`.
    - Links devem usar a tag `<a>` com `href` válido.
    - Fornecer **Skip Link** no layout principal (`<a href="#main-content" className="sr-only focus:not-sr-only ...">`) para usuários de teclado.
    - Botões de alternância (tags de filtro) devem utilizar `aria-pressed={isSelected}` e ser agrupados com `<div role="group" aria-label="...">`.
 
-3. **Leitores de Tela**:
+4. **Leitores de Tela**:
    - Atualizações assíncronas ou filtros em tempo real devem usar `aria-live="polite"` e `aria-atomic="true"`.
    - Elementos decorativos (ícones, separadores `·`, marcadores visuais `●`, monogramas visuais) devem conter `aria-hidden="true"`.
 
-4. **Movimento Reduzido (Motion Safety)**:
+5. **Movimento Reduzido (Motion Safety)**:
    - Respeitar a preferência do sistema operacional via `@media (prefers-reduced-motion: reduce)` no CSS global e classes `motion-reduce:transition-none motion-reduce:active:scale-100`.
 
 ---
