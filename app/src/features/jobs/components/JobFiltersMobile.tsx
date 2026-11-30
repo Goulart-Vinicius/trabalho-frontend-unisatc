@@ -4,7 +4,7 @@ import { FilterGroup } from "../../../shared/ui/FilterGroup";
 import { JobFiltersToggleBar } from "./JobFiltersToggleBar";
 import { SearchBar } from "./SearchBar";
 
-export const JobFiltersSidebar: FC = () => {
+export const JobFiltersMobile: FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const {
     filteredJobs,
@@ -30,7 +30,7 @@ export const JobFiltersSidebar: FC = () => {
   }
 
   return (
-    <div className="sticky top-20 z-30">
+    <div className="sticky top-20 z-30 sm:hidden">
       <aside
         aria-label="Filtros de vagas"
         className="absolute left-0 top-0 w-full max-h-[calc(100vh-6rem)] overflow-y-auto bg-white border border-[#e2e5e9] rounded-lg p-5 shadow-xl flex flex-col gap-6"
