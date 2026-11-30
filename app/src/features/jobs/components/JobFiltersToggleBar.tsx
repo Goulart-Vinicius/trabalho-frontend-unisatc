@@ -14,7 +14,7 @@ export const JobFiltersToggleBar: FC<JobFiltersToggleBarProps> = ({
   onClear,
 }) => {
   return (
-    <div className="sm:hidden sticky top-20 z-30 mb-4 flex w-full items-center justify-between gap-2 bg-white/95 backdrop-blur-sm border border-[#e2e5e9] rounded-lg p-1.5 shadow-sm">
+    <div className="sticky top-20 z-30 mb-4 flex w-full items-center justify-between gap-2 bg-white/95 backdrop-blur-sm border border-[#e2e5e9] rounded-lg p-1.5 shadow-sm">
       <button
         type="button"
         onClick={onOpen}

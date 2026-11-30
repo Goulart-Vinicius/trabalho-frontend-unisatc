@@ -1,6 +1,6 @@
 import { useEffect, type FC } from "react";
 import { useJobsContext } from "../hooks/useJobsContext";
-import { JobFiltersSidebar } from "./JobFilterSidebar";
+import { JobFiltersSidebar } from "./JobFiltersSidebar";
 import { JobList } from "./JobList";
 import { JobsError } from "./JobsError";
 import { JobsHeader } from "./JobsHeader";
@@ -17,23 +17,7 @@ export const JobsContent: FC = () => {
 
   const counterLabel = loading
     ? "Carregando..."
-    : `${filteredJobs.length} ${
-        filteredJobs.length === 1 ? "vaga" : "vagas"
-      } filtradas`;
-
-  let content;
-  if (error) {
-    content = <JobsError error={error} onRetry={() => window.location.reload()} />;
-  } else if (loading) {
-    content = <JobsSkeleton />;
-  } else {
-    content = (
-      <>
-        <JobFiltersSidebar />
-        <JobList />
-      </>
-    );
-  }
+    : `${filteredJobs.length} ${filteredJobs.length === 1 ? "vaga" : "vagas"} filtradas`;
 
   return (
     <section aria-labelledby="jobs-title" className="w-full py-4 sm:py-8">
@@ -42,7 +26,17 @@ export const JobsContent: FC = () => {
         showClearFilters={!error && hasActiveFilters}
         onClearFilters={clearFilters}
       />
-      {content}
+
+      {error ? (
+        <JobsError error={error} onRetry={() => window.location.reload()} />
+      ) : loading ? (
+        <JobsSkeleton />
+      ) : (
+        <>
+          <JobFiltersSidebar />
+          <JobList />
+        </>
+      )}
     </section>
   );
 };
