@@ -5,15 +5,28 @@ import { PublishJobForm } from "./PublishJobForm";
 import { PublishJobSuccess } from "./PublishJobSuccess";
 import type { IPublishJobForm } from "../types/publish-job";
 import { Link } from "react-router";
+import { useJobsContext } from "../../jobs/hooks/useJobsContext";
 
 export const PublishJob: FC = () => {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [submittedData, setSubmittedData] = useState<IPublishJobForm | null>(
     null,
   );
+  const { addJob } = useJobsContext();
 
   const { register, handleSubmit, errors, isSubmitting } = usePublishJobForm(
     (data) => {
+      const newJob = {
+        company: data.company,
+        role: data.role,
+        area: data.area,
+        description: data.description,
+        publishedAt: "Agora",
+        salary: data.salary,
+        type: data.type,
+        workplaceType: data.workplaceType,
+      };
+      addJob(newJob);
       setSubmittedData(data);
       setIsSubmitted(true);
     },
