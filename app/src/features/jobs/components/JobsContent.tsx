@@ -2,7 +2,6 @@ import { useEffect, type FC } from "react";
 import { useJobsContext } from "../hooks/useJobsContext";
 import { JobFiltersSidebar } from "./JobFiltersSidebar";
 import { JobList } from "./JobList";
-import { SearchBar } from "./SearchBar";
 import { JobsError } from "./JobsError";
 import { JobsHeader } from "./JobsHeader";
 import { JobsSkeleton } from "./JobsSkeleton";
@@ -34,15 +33,8 @@ export const JobsContent: FC = () => {
         <JobsSkeleton />
       ) : (
         <>
-          <div className="py-3 sm:py-4">
-            <SearchBar />
-          </div>
-          <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 lg:gap-8 items-start">
-            <JobFiltersSidebar />
-            <div className="lg:col-span-3">
-              <JobList />
-            </div>
-          </div>
+          <JobFiltersSidebar />
+          <JobList />
         </>
       )}
     </section>
