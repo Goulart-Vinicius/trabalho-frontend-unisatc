@@ -5,6 +5,7 @@ import { JobList } from "./JobList";
 import { SearchBar } from "./SearchBar";
 import { JobsError } from "./JobsError";
 import { JobsHeader } from "./JobsHeader";
+import { JobsSkeleton } from "./JobsSkeleton";
 
 export const JobsContent: FC = () => {
   const { filteredJobs, loading, error, hasActiveFilters, clearFilters } =
@@ -29,6 +30,8 @@ export const JobsContent: FC = () => {
 
       {error ? (
         <JobsError error={error} onRetry={() => window.location.reload()} />
+      ) : loading ? (
+        <JobsSkeleton />
       ) : (
         <>
           <div className="py-3 sm:py-4">
