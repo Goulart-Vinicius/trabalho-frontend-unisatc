@@ -17,7 +17,8 @@ Priorização por **ICE Score** = Impacto × Confiança × Facilidade (cada crit
 | T11 | Requisito      | RF7a | **Avaliar rota `/publish` vs `/publicar`** — o enunciado cita `/publicar`; se necessário, trocar a rota em `App.tsx` e todos os `<Link to="/publish">`   |    7    |     7     |     7      | **343** | [ ]    |
 | T12 | Responsividade | RF1  | **`PublishJob`: alinhar `<p>` do header** — remover `mx-auto` do parágrafo ou mudar `text-start` para `text-center` no `<header>`                        |    4    |     7     |     9      | **252** | [ ]    |
 | T13 | Responsividade | RF1  | **`Header`: encurtar texto do botão em mobile** — exibir "Publicar" em mobile e "Publicar vaga R$ 299" em sm+ via `hidden` / `sm:inline`                 |    5    |     6     |     7      | **210** | [ ]    |
-| T14 | Responsividade | RF1  | **`JobFiltersSidebar`: condicionar `sticky`** — trocar `sticky top-20` por `lg:sticky lg:top-20` pois em mobile (1 coluna) o sticky não tem efeito útil  |    2    |     9     |     9      | **162** | [ ]    |
+| T14 | Responsividade |      | **Transformar projeto em mobile-first**                                                                                                                  |    6    |     8     |     4      | **192** | [ ]    |
+| T15 | Responsividade | RF1  | **`JobFiltersSidebar`: condicionar `sticky`** — trocar `sticky top-20` por `lg:sticky lg:top-20` pois em mobile (1 coluna) o sticky não tem efeito útil  |    2    |     9     |     9      | **162** | [ ]    |
 
 ---
 
