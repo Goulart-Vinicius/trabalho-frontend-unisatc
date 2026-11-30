@@ -42,7 +42,7 @@ export const Header: FC = () => {
           </Link>
           <Link to="/publicar">
             <Button size="sm" variant="cobalt" className="font-medium">
-              Publicar vaga R$ 299
+              Publicar<span className="hidden sm:inline"> vaga R$ 299</span>
             </Button>
           </Link>
         </div>
