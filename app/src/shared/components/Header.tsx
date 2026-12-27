@@ -21,14 +21,6 @@ export const Header: FC = () => {
             </span>
             <span>OpenBoard</span>
           </Link>
-
-          <div className="hidden sm:flex items-center gap-2 pl-3 border-l border-[#e2e5e9] text-xs font-medium text-[#5f6774]">
-            <span aria-hidden="true" className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 motion-reduce:hidden"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-            </span>
-            <span>Índice aberto</span>
-          </div>
         </div>
 
         <div className="flex items-center gap-4">
